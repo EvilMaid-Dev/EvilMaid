@@ -1174,7 +1174,7 @@ test('the hint describes the automatic check instead of denying any network use'
 
 test('the source section shows what is in effect, and saving posts the one address', async () => {
     const h = await harness({ status: statusOf({ installed: true }), source: configuredSource });
-    assert.match(h.html(), /https:\/\/github\.com\/Sycun\/EvilMaid\.git/,
+    assert.match(h.html(), /https:\/\/github\.com\/example-org\/evilmaid\.git/,
         'the effective address must be visible');
     assert.match(h.html(), /update-source-url/, 'the editable address field must be there');
     assert.match(h.html(), /update-source-save-btn/);

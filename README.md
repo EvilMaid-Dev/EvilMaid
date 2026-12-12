@@ -290,18 +290,6 @@ Compress the 5 MB nuclei report, summarize critical CVEs, and attach the artifac
 Build an attack chain for the latest engagement and export the node list with severity >= high.
 ```
 
-## Attribution & Changes
-
-EvilMaid is an adapted, rebranded distribution of **CyberStrikeAI**, distributed under the Apache License 2.0. See [NOTICE](NOTICE) for the full attribution statement.
-
-Changes made relative to the original project:
-
-- Renamed the project, code identifiers, binaries, environment variables, HTTP headers, web assets and bundled client plugins from `CyberStrikeAI` to `EvilMaid`, including the Go module path, file and directory names, and JavaScript globals.
-- Replaced the project name, logo, favicon and browser-extension icons with EvilMaid assets.
-- Removed the original author's community channels, sponsorship/backlink material and WeCom group QR codes from the documentation, and deleted the corresponding image files.
-- Removed prebuilt plugin artifacts and screenshots taken from the original build.
-- Added [SECURITY_WARNING.md](SECURITY_WARNING.md) and this attribution section.
-
 ## License
 
 EvilMaid is licensed under the Apache License 2.0.  
@@ -323,7 +311,7 @@ EvilMaid is a professional security testing platform designed to assist security
 
 **The developers are not responsible for any misuse!** Please ensure your usage complies with local laws and regulations, and that you have obtained explicit authorization from the target system owner.
 
-For vulnerability reporting and deployment hardening guidance, see [SECURITY.md](SECURITY.md).
+Use EvilMaid only for lawful, authorized security auditing; see [SECURITY_WARNING.md](SECURITY_WARNING.md) for the permitted and prohibited uses, and [SECURITY.md](SECURITY.md) for vulnerability reporting and deployment hardening guidance.
 
 ---
 

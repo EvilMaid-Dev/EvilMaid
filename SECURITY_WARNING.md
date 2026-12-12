@@ -67,4 +67,4 @@ The authors and contributors of this project accept no liability for unauthorize
 
 ---
 
-改编再发布版本：本工具是 [README](README.md)「归属与改动说明」所述上游项目的改编版，许可证与归属声明见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+改编再发布版本：本工具是上游项目的改编版，许可证与归属声明见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。

@@ -283,18 +283,6 @@ EvilMaid/
 构建最新一次测试的攻击链，只导出风险 >= 高的节点列表。
 ```
 
-## 归属与改动说明
-
-EvilMaid 是 **CyberStrikeAI** 的改编再发布版本，以 Apache License 2.0 授权分发。完整归属声明见 [NOTICE](NOTICE)。
-
-相对原项目的改动：
-
-- 将项目名、代码标识符、二进制名、环境变量、HTTP 头、前端资源与捆绑客户端插件由 `CyberStrikeAI` 更名为 `EvilMaid`，包括 Go 模块路径、文件与目录名、JavaScript 全局变量。
-- 将项目名称、Logo、favicon 与浏览器扩展图标替换为 EvilMaid 素材。
-- 从文档中移除原作者的社区渠道、赞助/互链内容与企业微信群二维码，并删除对应图片文件。
-- 移除原构建产出的插件二进制与界面截图。
-- 新增 [SECURITY_WARNING.md](SECURITY_WARNING.md) 与本归属说明。
-
 ## 许可证
 
 EvilMaid 采用 **Apache License 2.0** 开源许可。  
@@ -316,7 +304,7 @@ EvilMaid 是一个专业的安全测试平台，旨在帮助安全研究人员�
 
 **开发者不对任何滥用行为负责！** 请确保您的使用符合当地法律法规，并获得目标系统所有者的明确授权。
 
-安全问题报告与部署加固建议见 [SECURITY.md](SECURITY.md)。
+仅可对已获明确授权的目标进行合法的安全审计，允许与禁止的用途见 [SECURITY_WARNING.md](SECURITY_WARNING.md)；安全问题报告与部署加固建议见 [SECURITY.md](SECURITY.md)。
 
 ---
 

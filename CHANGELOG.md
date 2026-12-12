@@ -2,7 +2,7 @@
 
 ## EvilMaid fork baseline (2026-12-12)
 
-首次以 EvilMaid 名义发布。本版本是 README「归属与改动说明」所述上游项目的改编再发布版本，不含功能变更；上游历史见下方 Unreleased 及更早条目。
+首次以 EvilMaid 名义发布。本版本是上游项目的改编再发布版本（版权与授权沿用 [LICENSE](LICENSE)，归属声明见 [NOTICE](NOTICE)），不含功能变更；上游历史见下方 Unreleased 及更早条目。
 
 ### Changed
 
