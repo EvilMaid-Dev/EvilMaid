@@ -6,6 +6,17 @@
 
 EvilMaid is an adapted redistribution of **CyberStrikeAI**, distributed under the Apache License 2.0. See [NOTICE](NOTICE) for the complete attribution notice.
 
+<div align="center">
+
+<img alt="Go 1.25" src="https://img.shields.io/badge/Go-1.25-00ADD8?logo=go&logoColor=white&style=flat-square">
+<img alt="Apache License 2.0" src="https://img.shields.io/badge/license-Apache--2.0-1F6FEB?style=flat-square">
+<img alt="MCP native tools" src="https://img.shields.io/badge/tools-MCP%20native-6E56CF?style=flat-square">
+<img alt="Windows, Linux and macOS" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-4B5563?style=flat-square">
+
+</div>
+
+
+
 [中文](README_CN.md) | [English](README.md)
 
 **The system of action for AI-native cybersecurity—where intent becomes governed execution, evidence becomes operational memory, and every operation improves the next.**
@@ -317,3 +328,7 @@ Use EvilMaid only for lawful, authorized security auditing; see [SECURITY_WARNIN
 ---
 
 Need help or want to contribute? Open an issue or PR—community tooling additions are welcome!
+
+<div align="center">
+  <img src="https://count.getloli.com/@evilmaid?theme=rule34&padding=1&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="visitors" >
+</div>

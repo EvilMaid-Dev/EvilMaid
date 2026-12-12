@@ -6,6 +6,17 @@
 
 EvilMaid 是 **CyberStrikeAI** 的改编再发布版本，以 Apache License 2.0 授权分发。完整归属声明见 [NOTICE](NOTICE)。
 
+<div align="center">
+
+<img alt="Go 1.25" src="https://img.shields.io/badge/Go-1.25-00ADD8?logo=go&logoColor=white&style=flat-square">
+<img alt="Apache License 2.0" src="https://img.shields.io/badge/license-Apache--2.0-1F6FEB?style=flat-square">
+<img alt="MCP native tools" src="https://img.shields.io/badge/tools-MCP%20native-6E56CF?style=flat-square">
+<img alt="Windows, Linux and macOS" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-4B5563?style=flat-square">
+
+</div>
+
+
+
 [中文](README_CN.md) | [English](README.md)
 
 **EvilMaid 是 AI 原生网络安全的智能执行中枢——让意图转化为受治理的行动，让证据沉淀为运营记忆，并让每次行动优化下一次行动。**
@@ -311,3 +322,7 @@ EvilMaid 是一个专业的安全测试平台，旨在帮助安全研究人员�
 ---
 
 欢迎提交 Issue/PR 贡献新的工具模版或优化建议！
+
+<div align="center">
+  <img src="https://count.getloli.com/@evilmaid?theme=rule34&padding=1&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="visitors" >
+</div>
