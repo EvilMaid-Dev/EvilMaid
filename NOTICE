@@ -1,0 +1,19 @@
+EvilMaid
+Copyright 2026 the EvilMaid contributors
+
+This product is an adapted distribution of the upstream project identified in
+README.md, section "Attribution & Changes". The original work is:
+
+    Copyright 2025 Ed1s0nZ
+    Licensed under the Apache License, Version 2.0 (see the LICENSE file)
+
+This distribution has been modified. Project name, code identifiers, module
+path, binary names, environment variables, HTTP headers, web assets, bundled
+client plugins and documentation were changed as part of the adaptation. Every
+source file in this repository was modified from the original work; see
+README.md for the change summary.
+
+The original copyright, license text and attribution notices are retained. The
+rebranded names and logos in this distribution do not imply endorsement by, or
+affiliation with, the original author. The names, logos, sponsorship material
+and community channels of the original project are not redistributed here.
