@@ -4,6 +4,8 @@
 
 # EvilMaid
 
+EvilMaid 是 **CyberStrikeAI** 的改编再发布版本，以 Apache License 2.0 授权分发。完整归属声明见 [NOTICE](NOTICE)。
+
 [中文](README_CN.md) | [English](README.md)
 
 **EvilMaid 是 AI 原生网络安全的智能执行中枢——让意图转化为受治理的行动，让证据沉淀为运营记忆，并让每次行动优化下一次行动。**

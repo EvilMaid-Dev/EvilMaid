@@ -4,6 +4,7 @@
 
 # EvilMaid
 
+EvilMaid is an adapted redistribution of **CyberStrikeAI**, distributed under the Apache License 2.0. See [NOTICE](NOTICE) for the complete attribution notice.
 
 [中文](README_CN.md) | [English](README.md)
 
