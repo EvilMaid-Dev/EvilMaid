@@ -19,7 +19,7 @@ const HANDLES = ['startUpdateApply', 'checkForUpdates', 'rollbackUpdate',
     'startRestartNow', 'refreshUpdatePage'];
 
 // The envelope shape GET /api/system/update answers with, plus what the source endpoints return.
-const officialRepo = 'https://github.com/EvilMaid-Dev/evilmaid.git';
+const officialRepo = 'https://github.com/EvilMaid-Dev/EvilMaid.git';
 const emptySource = { repo: '', configured: false, defaultRepo: officialRepo };
 const configuredSource = { repo: 'https://github.com/example-org/evilmaid.git', configured: true, defaultRepo: officialRepo };
 const adoptPlan = {

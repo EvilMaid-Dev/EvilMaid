@@ -126,7 +126,7 @@ EvilMaid 将规划、执行、人工监督、证据与复盘连接在同一个�
 
 **一条命令部署：**
 ```bash
-git clone https://github.com/EvilMaid-Dev/evilmaid.git
+git clone https://github.com/EvilMaid-Dev/EvilMaid.git
 cd EvilMaid
 chmod +x run.sh && ./run.sh
 ```

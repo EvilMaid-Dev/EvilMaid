@@ -126,7 +126,7 @@ See [tools/README_EN.md](tools/README_EN.md) for tool definitions, customization
 
 **One-Command Deployment:**
 ```bash
-git clone https://github.com/EvilMaid-Dev/evilmaid.git
+git clone https://github.com/EvilMaid-Dev/EvilMaid.git
 cd EvilMaid
 chmod +x run.sh && ./run.sh
 ```
